@@ -109,6 +109,3 @@ The solver executes untrusted challenge material in containers by design, but th
 ## Credits
 
 Challenge authors are credited in the individual challenge descriptions. CTFd interaction and HTML conversion helpers in `pull_challenges.py` are based on [Eruditus](https://github.com/es3n1n/Eruditus).
-# niteCTF26
-# niteCTF26
-# niteCTF26
