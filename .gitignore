@@ -1,0 +1,30 @@
+# Secrets / local config
+.env
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ty_cache/
+
+# Runtime artifacts
+challenges/
+logs/
+*.log
+
+# Local working data (large artifacts, downloads, memory dumps)
+work/
+
+# Vendored binaries
+tools/qemu/
+
+# Scratch / tokens
+.scratch/
+.scratch_itoken_now.txt
+t2.js
+
+# Vendored binaries (root)
+qemu/
